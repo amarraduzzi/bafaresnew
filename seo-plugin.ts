@@ -59,6 +59,7 @@ function schema(l: Language) {
           addressLocality: BUSINESS.city,
           addressCountry: BUSINESS.country,
         },
+        geo: { '@type': 'GeoCoordinates', latitude: 34.0151702, longitude: -6.8461377 },
         hasMap: BUSINESS.maps,
         openingHoursSpecification: [
           {
