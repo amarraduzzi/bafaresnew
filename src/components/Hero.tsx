@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useTransform } from 'motion/react';
 import { Language } from '../types';
+import { SEO } from '../seo/seo';
 import { translations } from '../data/translations';
 import { YEAR_NOW, YEAR_START } from '../data/scenes';
 import thenImg from '../assets/images/hero-then.webp';
@@ -192,7 +193,8 @@ export const Hero: React.FC<Props> = ({ lang, ready, anchorRef }) => {
       {/* Tekst */}
       <div className="absolute inset-0 flex flex-col justify-end md:justify-center px-6 md:px-16 pb-36 md:pb-0 pointer-events-none">
         <div className="max-w-xl pointer-events-auto">
-          <h1 className="text-white font-black leading-[0.95] tracking-tight text-4xl sm:text-5xl md:text-6xl">{c.h}</h1>
+          <h1 className="text-[#E5BE01] font-extrabold text-xs sm:text-sm uppercase tracking-[0.18em] mb-3">{SEO[lang].h1}</h1>
+          <p className="text-white font-black leading-[0.95] tracking-tight text-4xl sm:text-5xl md:text-6xl">{c.h}</p>
           <p
             aria-live="off"
             className="text-[#E5BE01] font-black leading-[0.85] tabular-nums tracking-tighter text-[24vw] md:text-[14vw] mt-2"

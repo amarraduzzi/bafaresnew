@@ -8,49 +8,21 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <title>Ba Fares 1957 — Laiterie marocaine à Rabat, Diour Jamaa</title>
-    <meta name="description" content="Ba Fares - Le goût du bled depuis 1957 à Rabat Diour Jamaa. Petit-déjeuner marocain beldi, rghaif, harcha, couscous, harira et pâtisseries artisanales." />
+    <!--SEO_HEAD-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <meta name="theme-color" content="#000000" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "Ba Fares 1957",
-      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=800&q=80",
-      "telephone": "+212537660057",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Avenue Al Ghazali, Imm. Frej N2, Diour Jamaa",
-        "addressLocality": "Rabat",
-        "addressCountry": "MA"
-      },
-      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 07:00-23:00",
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "07:00",
-          "closes": "23:00"
-        }
-      ],
-      "servesCuisine": ["Moroccan", "Traditional", "Breakfast", "Pastries"],
-      "priceRange": "$$"
-    }
-    </script>
+    <style>
+      /* Tekstversie voor zoekmachines: alleen zichtbaar als JavaScript na 2,5 s nog niet geladen is */
+      .ssr{opacity:0;animation:ssr-show .2s 2.5s forwards;max-width:46rem;margin:0 auto;padding:6rem 1.5rem;font-family:Inter,system-ui,sans-serif;color:#fff;line-height:1.6}
+      .ssr h1,.ssr h2{color:#E5BE01;font-weight:900;line-height:1.1}
+      .ssr a{color:#E5BE01}
+      @keyframes ssr-show{to{opacity:1}}
+    </style>
   </head>
   <body class="bg-black text-white antialiased selection:bg-[#E5BE01] selection:text-black">
-    <div id="root"></div>
+    <div id="root"><!--SEO_BODY--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

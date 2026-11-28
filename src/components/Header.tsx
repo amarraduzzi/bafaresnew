@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Phone } from 'lucide-react';
 import { Language } from '../types';
 import { translations } from '../data/translations';
+import { LANG_PATH } from '../seo/seo';
 import logo from '../assets/images/bafareslogo.jpg';
 
 const LANGS: { id: Language; label: string }[] = [
@@ -11,9 +12,9 @@ const LANGS: { id: Language; label: string }[] = [
 ];
 
 const NAV: Record<Language, { href: string; label: string }[]> = {
-  fr: [{ href: '#histoire', label: 'Histoire' }, { href: '#signatures', label: 'Signatures' }, { href: '#menu', label: 'Menu' }, { href: '#nous-trouver', label: 'Contact' }],
-  ar: [{ href: '#histoire', label: 'قصتنا' }, { href: '#signatures', label: 'المميزة' }, { href: '#menu', label: 'القائمة' }, { href: '#nous-trouver', label: 'اتصل بنا' }],
-  en: [{ href: '#histoire', label: 'Story' }, { href: '#signatures', label: 'Signatures' }, { href: '#menu', label: 'Menu' }, { href: '#nous-trouver', label: 'Contact' }],
+  fr: [{ href: '#histoire', label: 'Histoire' }, { href: '#petit-dejeuner', label: 'Petit-déj' }, { href: '#menu', label: 'Menu' }, { href: '#nous-trouver', label: 'Contact' }],
+  ar: [{ href: '#histoire', label: 'قصتنا' }, { href: '#petit-dejeuner', label: 'الفطور' }, { href: '#menu', label: 'القائمة' }, { href: '#nous-trouver', label: 'اتصل بنا' }],
+  en: [{ href: '#histoire', label: 'Story' }, { href: '#petit-dejeuner', label: 'Breakfast' }, { href: '#menu', label: 'Menu' }, { href: '#nous-trouver', label: 'Contact' }],
 };
 
 interface HeaderProps { lang: Language; setLang: (l: Language) => void }
@@ -46,15 +47,16 @@ export const Header: React.FC<HeaderProps> = ({ lang, setLang }) => {
 
           <div className="flex items-center rounded-full border border-white/25 overflow-hidden" role="group" aria-label="Langue">
             {LANGS.map((l) => (
-              <button
+              <a
                 key={l.id}
-                type="button"
-                onClick={() => setLang(l.id)}
-                aria-pressed={lang === l.id}
+                href={LANG_PATH[l.id]}
+                hrefLang={l.id}
+                onClick={(e) => { e.preventDefault(); setLang(l.id); }}
+                aria-current={lang === l.id ? 'page' : undefined}
                 className={`px-2.5 py-1.5 text-xs font-bold transition-colors ${lang === l.id ? 'bg-[#E5BE01] text-black' : 'text-white/80 hover:text-white'}`}
               >
                 {l.label}
-              </button>
+              </a>
             ))}
           </div>
 

@@ -166,7 +166,7 @@ export const translations: Record<Language, Translations> = {
       callNow: 'Appeler le 0537 660 057',
     },
     footer: {
-      tagline: 'Restaurant traditionnel marocain à Rabat depuis 1957. Le goût authentique du bled.',
+      tagline: 'Petit-déjeuner marocain, laiterie et café traditionnel à Rabat depuis 1957. Le goût authentique du bled.',
       rights: 'Tous droits réservés.',
       legalNotice: 'Mentions Légales',
       backToTop: 'Haut de page',
@@ -256,7 +256,7 @@ export const translations: Record<Language, Translations> = {
       callNow: 'الاتصال بـ 0537660057',
     },
     footer: {
-      tagline: 'مطعم مغربي تقليدي بالرباط منذ 1957. المذاق الأصيل لبلادنا.',
+      tagline: 'فطور مغربي، محلبة ومقهى تقليدي بالرباط منذ 1957. المذاق الأصيل لبلادنا.',
       rights: 'جميع الحقوق محفوظة.',
       legalNotice: 'الشروط والمعلومات القانونية',
       backToTop: 'إلى الأعلى',
@@ -346,7 +346,7 @@ export const translations: Record<Language, Translations> = {
       callNow: 'Call 0537 660 057',
     },
     footer: {
-      tagline: 'Traditional Moroccan restaurant in Rabat since 1957. The authentic taste of home.',
+      tagline: 'Moroccan breakfast, dairy and traditional café in Rabat since 1957. The authentic taste of home.',
       rights: 'All rights reserved.',
       legalNotice: 'Legal Notice',
       backToTop: 'Back to top',

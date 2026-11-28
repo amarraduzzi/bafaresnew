@@ -13,6 +13,9 @@ import { Today } from './components/Today';
 import { MenuSection } from './components/MenuSection';
 import { FindUs } from './components/FindUs';
 import { Footer } from './components/Footer';
+import { Breakfast } from './components/Breakfast';
+import { Faq } from './components/Faq';
+import { LANG_PATH, langFromPath, applyHead } from './seo/seo';
 
 const skipIntro = () => {
   try {
@@ -22,7 +25,22 @@ const skipIntro = () => {
 };
 
 export default function App() {
-  const [lang, setLang] = useState<Language>('fr');
+  const [lang, setLangState] = useState<Language>(() =>
+    typeof window === 'undefined' ? 'fr' : langFromPath(window.location.pathname),
+  );
+
+  // Elke taal heeft een eigen adres (/, /ar/, /en/) zodat Google alle drie vindt
+  const setLang = useCallback((l: Language) => {
+    setLangState(l);
+    const target = LANG_PATH[l] + window.location.hash;
+    if (window.location.pathname + window.location.hash !== target) window.history.pushState(null, '', target);
+  }, []);
+
+  useEffect(() => {
+    const on = () => setLangState(langFromPath(window.location.pathname));
+    window.addEventListener('popstate', on);
+    return () => window.removeEventListener('popstate', on);
+  }, []);
   const [phase, setPhase] = useState<Phase>(() => (skipIntro() ? 'done' : 'intro'));
   const anchorRef = useRef<HTMLDivElement>(null);
 
@@ -43,6 +61,7 @@ export default function App() {
     const el = document.documentElement;
     el.setAttribute('lang', lang);
     el.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    applyHead(lang);
   }, [lang]);
 
   return (
@@ -60,8 +79,10 @@ export default function App() {
         <Zellige />
         <Vitrine lang={lang} />
         <Today lang={lang} />
+        <Breakfast lang={lang} />
         <MenuSection lang={lang} />
         <Zellige />
+        <Faq lang={lang} />
         <FindUs lang={lang} />
       </main>
 
