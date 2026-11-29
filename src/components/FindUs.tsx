@@ -23,7 +23,7 @@ const useIsDesktop = () => {
 
 const isOpen = () => {
   const h = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hour12: false, timeZone: 'Africa/Casablanca' }).format(new Date()));
-  return h >= 7 && h < 23;
+  return h >= 7 && h < 22;
 };
 
 // Marmer-wit, zoals de toonbank. De kaart is zwart-wit, het geel zit alleen in de knoppen.

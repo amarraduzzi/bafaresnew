@@ -68,9 +68,9 @@ const Col: React.FC<ColProps> = ({ img, alt, num, text, label, index, still, cla
 };
 
 const TEXT: Record<Language, { years: string; dishes: string; hours: string; hoursV: string }> = {
-  fr: { years: 'ans, et le même verre', dishes: 'plats au menu', hours: 'tous les jours', hoursV: '7h–23h' },
-  ar: { years: 'سنة، ونفس الكأس', dishes: 'طبقاً في القائمة', hours: 'كل يوم', hoursV: '7:00–23:00' },
-  en: { years: 'years, and the same glass', dishes: 'dishes on the menu', hours: 'every day', hoursV: '7am–11pm' },
+  fr: { years: 'ans, et le même verre', dishes: 'plats au menu', hours: 'tous les jours', hoursV: '7h–22h' },
+  ar: { years: 'سنة، ونفس الكأس', dishes: 'طبقاً في القائمة', hours: 'كل يوم', hoursV: '7:00–22:00' },
+  en: { years: 'years, and the same glass', dishes: 'dishes on the menu', hours: 'every day', hoursV: '7am–10pm' },
 };
 
 // Geel vlak: het bewijs. Wat de tijd niet heeft kunnen wegnemen, in foto's en cijfers.

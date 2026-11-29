@@ -12,14 +12,14 @@ export const FindUsSection: React.FC<FindUsSectionProps> = ({ lang }) => {
 
   const [isOpenNow, setIsOpenNow] = useState(true);
 
-  // Check live open/closed status for Rabat hours (07:00 - 23:00)
+  // Check live open/closed status for Rabat hours (07:00 - 22:00)
   useEffect(() => {
     const checkStatus = () => {
       const now = new Date();
       // Get current hour in local/Rabat time (0-23)
       const currentHour = now.getHours();
-      // Open between 07:00 and 22:59 (closes at 23:00)
-      if (currentHour >= 7 && currentHour < 23) {
+      // Open between 07:00 and 21:59 (closes at 22:00)
+      if (currentHour >= 7 && currentHour < 22) {
         setIsOpenNow(true);
       } else {
         setIsOpenNow(false);
@@ -69,7 +69,7 @@ export const FindUsSection: React.FC<FindUsSectionProps> = ({ lang }) => {
                   </span>
                   <span className="text-[11px] text-[#8C5E3C] font-medium">
                     {isOpenNow
-                      ? (lang === 'ar' ? 'يغلق الساعة 23:00 ليلاً' : lang === 'en' ? 'Closes at 11:00 PM' : 'Ferme à 23h00')
+                      ? (lang === 'ar' ? 'يغلق الساعة 22:00 ليلاً' : lang === 'en' ? 'Closes at 10:00 PM' : 'Ferme à 22h00')
                       : (lang === 'ar' ? 'يفتح الساعة 07:00 صباحاً' : lang === 'en' ? 'Opens at 07:00 AM' : 'Ouvre à 07h00')}
                   </span>
                 </div>

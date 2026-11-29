@@ -19,7 +19,7 @@ export const BUSINESS = {
   city: 'Rabat',
   country: 'MA',
   opens: '07:00',
-  closes: '23:00',
+  closes: '22:00',
   instagram: 'https://www.instagram.com/bafares.1957',
   maps: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Ba Fares Avenue Al Ghazali Imm Frej Diour Jamaa Rabat')}`,
   founded: '1957',
@@ -74,7 +74,7 @@ export const SEO: Record<Language, SeoCopy> = {
       },
       {
         q: 'À quelle heure ouvre Ba Fares ?',
-        a: 'Ba Fares ouvre tous les jours à 7h00 et ferme à 23h00. Le petit-déjeuner est servi dès l’ouverture.',
+        a: 'Ba Fares ouvre tous les jours à 7h00 et ferme à 22h00. Le petit-déjeuner est servi dès l’ouverture.',
       },
       {
         q: 'Combien coûte un petit-déjeuner chez Ba Fares ?',
@@ -92,7 +92,7 @@ export const SEO: Record<Language, SeoCopy> = {
     menuTitle: 'Le menu',
     addressTitle: 'Adresse',
     hoursTitle: 'Horaires',
-    hours: 'Tous les jours, de 07h00 à 23h00',
+    hours: 'Tous les jours, de 07h00 à 22h00',
     address: 'Avenue Al Ghazali, Imm. Frej N2, Diour Jamaa, Rabat',
   },
   ar: {
@@ -120,7 +120,7 @@ export const SEO: Record<Language, SeoCopy> = {
       },
       {
         q: 'متى يفتح با فارس؟',
-        a: 'يفتح با فارس كل يوم من السابعة صباحاً حتى الحادية عشرة ليلاً. الفطور يُقدَّم منذ الافتتاح.',
+        a: 'يفتح با فارس كل يوم من السابعة صباحاً حتى العاشرة ليلاً. الفطور يُقدَّم منذ الافتتاح.',
       },
       {
         q: 'كم ثمن الفطور في با فارس؟',
@@ -138,7 +138,7 @@ export const SEO: Record<Language, SeoCopy> = {
     menuTitle: 'القائمة',
     addressTitle: 'العنوان',
     hoursTitle: 'أوقات العمل',
-    hours: 'كل يوم، من 07:00 صباحاً إلى 23:00 ليلاً',
+    hours: 'كل يوم، من 07:00 صباحاً إلى 22:00 ليلاً',
     address: 'شارع الغزالي، عمارة فريج رقم 2، ديور الجامع، الرباط',
   },
   en: {
@@ -166,7 +166,7 @@ export const SEO: Record<Language, SeoCopy> = {
       },
       {
         q: 'What time does Ba Fares open?',
-        a: 'Ba Fares is open every day from 7:00am to 11:00pm. Breakfast is served from opening time.',
+        a: 'Ba Fares is open every day from 7:00am to 10:00pm. Breakfast is served from opening time.',
       },
       {
         q: 'How much is breakfast at Ba Fares?',
@@ -184,7 +184,7 @@ export const SEO: Record<Language, SeoCopy> = {
     menuTitle: 'Menu',
     addressTitle: 'Address',
     hoursTitle: 'Opening hours',
-    hours: 'Every day, 7:00am to 11:00pm',
+    hours: 'Every day, 7:00am to 10:00pm',
     address: 'Avenue Al Ghazali, Imm. Frej N2, Diour Jamaa, Rabat',
   },
 };
